@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Records | Students</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="topbar">
+
+        <a class="brand" href="index.html">
+            Student Records
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="students.html">Students</a>
+            <a href="add-student.html">Add Students</a>
+            <a href="course.html">Courses</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <h1>Students List</h1>
+
+        <p>Our registered student details are displayed below.</p>
+
+        <!-- Student Table -->
+        <div class="table-wrap">
+
+            <table id="studentTable">
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Asha</td>
+                        <td>asha@example.com</td>
+                        <td>20</td>
+                        <td>Python</td>
+                        <td>
+                            <button class="button remove-btn" type="button"
+                                onclick="removeStudent(this)">
+                                Remove
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Barath</td>
+                        <td>barath@example.com</td>
+                        <td>21</td>
+                        <td>Web Development</td>
+                        <td>
+                            <button class="button remove-btn" type="button"
+                                onclick="removeStudent(this)">
+                                Remove
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Kavin</td>
+                        <td>kavin@example.com</td>
+                        <td>22</td>
+                        <td>Java</td>
+                        <td>
+                            <button class="button remove-btn" type="button"
+                                onclick="removeStudent(this)">
+                                Remove
+                            </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- Add Student Button -->
+        <p>
+            <a class="button" href="add-student.html">
+                Add a Student
+            </a>
+        </p>
+
+
+
+</body>
+</html>

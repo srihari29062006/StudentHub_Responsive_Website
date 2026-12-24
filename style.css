@@ -1,0 +1,202 @@
+
+/* 1. General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #a4bae6;
+    color: #161717;
+    line-height: 1.6;
+}
+
+/* 2. Header and navigation */
+.topbar {
+    background: #242526;
+    color: rgb(29, 27, 27);
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: rgb(236, 229, 229);
+    text-decoration: none;
+    font-size: 1.35rem;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navbar a {
+    color: rgb(228, 217, 217);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* 3. Home page hero section */
+.hero {
+    text-align: center;
+    background: #9abff2;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0 0 10px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+/* 4. Main content */
+.content {
+    width: min(1000px, 90%);
+    margin: 40px auto;
+}
+
+.narrow {
+    max-width: 650px;
+}
+
+/* 5. Buttons */
+.button {
+    display: inline-block;
+    background: #141212;
+    color: rgb(243, 225, 225);
+    border: 0;
+    border-radius: 5px;
+    padding: 11px 18px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.button:hover {
+    background: #104b8c;
+}
+
+.button.secondary {
+    background: #0b0b0c;
+    margin-left: 8px;
+}
+
+/* 6. Student and contact forms */
+.student-form {
+    background: rgb(79, 83, 138);
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+.student-form label {
+    display: block;
+    font-weight: bold;
+    margin: 13px 0 5px;
+}
+
+.student-form input,
+.student-form select,
+.student-form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #c2c8d2;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.student-form button {
+    margin-top: 18px;
+}
+
+/* 7. Form success messages */
+.message {
+    color: #147344;
+    font-weight: bold;
+}
+
+/* 8. Student records table */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid #cbd3df;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #173b70;
+    color: white;
+}
+
+/* 9. Course cards */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #dce2eb;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+.course-card h2 {
+    color: #173b70;
+    margin-top: 0;
+}
+
+/* 10. Footer */
+footer {
+    margin-top: 50px;
+    background: #173b70;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* 11. Responsive design */
+@media (max-width: 700px) {
+    .topbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 12px 16px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 50px 18px;
+    }
+}
